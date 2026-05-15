@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional Services - ZF Mathin offers Architectural Design, Interior Design, 3D Visualization, Factory Design">
+    <meta name="keywords" content="Services, Architectural Design, Interior Design, 3D Visualization, Factory Design, AutoCAD">
+    <title>Services | ZF Mathin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#0A0A0A', secondary: '#1A1A1A', accent: '#D4A853', 'accent-light': '#E8B84A', 'card-bg': '#141414', border: '#2A2A2A' },
+                    fontFamily: { poppins: ['Poppins', 'sans-serif'], bangla: ['Hind Siliguri', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-primary text-white">
+    <div class="preloader"><div class="loader-circle"></div></div>
+    <a href="https://wa.me/8801234567890" target="_blank" class="whatsapp-float"><i class="ri-whatsapp-line"></i></a>
+
+    <header class="header fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="text-2xl font-bold text-gradient-gold">ZF<span class="text-white">Mathin</span></a>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="index.html" class="nav-link text-white hover:text-accent">Home</a>
+                    <a href="about.html" class="nav-link text-white hover:text-accent">About</a>
+                    <a href="services.html" class="nav-link text-white hover:text-accent active">Services</a>
+                    <a href="projects.html" class="nav-link text-white hover:text-accent">Projects</a>
+                    <a href="gallery.html" class="nav-link text-white hover:text-accent">Gallery</a>
+                    <a href="blog.html" class="nav-link text-white hover:text-accent">Blog</a>
+                    <a href="contact.html" class="nav-link text-white hover:text-accent">Contact</a>
+                </nav>
+                <div class="hidden md:block"><a href="consultation.html" class="btn-gold text-sm">Get Consultation</a></div>
+                <button class="md:hidden mobile-toggle text-2xl text-white"><i class="ri-menu-4-line"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu fixed top-0 right-0 w-full max-w-md h-full bg-secondary z-50 md:hidden">
+        <div class="p-6">
+            <button class="mobile-close absolute top-6 right-6 text-2xl text-white"><i class="ri-close-line"></i></button>
+            <nav class="flex flex-col gap-6 mt-12">
+                <a href="index.html" class="nav-link text-xl text-white">Home</a>
+                <a href="about.html" class="nav-link text-xl text-white">About</a>
+                <a href="services.html" class="nav-link text-xl text-white">Services</a>
+                <a href="projects.html" class="nav-link text-xl text-white">Projects</a>
+                <a href="gallery.html" class="nav-link text-xl text-white">Gallery</a>
+                <a href="blog.html" class="nav-link text-xl text-white">Blog</a>
+                <a href="contact.html" class="nav-link text-xl text-white">Contact</a>
+                <a href="consultation.html" class="btn-gold text-center mt-4">Get Consultation</a>
+            </nav>
+        </div>
+    </div>
+
+    <section class="page-header">
+        <div class="container mx-auto px-6">
+            <div class="fade-up">
+                <span class="text-accent text-sm font-semibold uppercase tracking-wider">Services</span>
+                <h1 class="text-5xl font-bold mt-2">Professional Services</h1>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-primary">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-up">
+                <span class="text-accent text-sm font-semibold uppercase tracking-wider">What I Offer</span>
+                <h2 class="text-4xl font-bold mt-2">Design Services</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="card-dark p-8 fade-up">
+                    <div class="service-icon mb-6"><i class="ri-building-line"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">Architectural Design</h3>
+                    <p class="text-gray-400 mb-4">Comprehensive architectural design services for residential, commercial, and industrial buildings. From concept to completion.</p>
+                    <ul class="space-y-2 text-gray-400 mb-6">
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Concept Design</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Floor Planning</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Elevation Design</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> 3D Modeling</li>
+                    </ul>
+                    <a href="consultation.html" class="text-accent hover:text-accent-light">Get Quote <i class="ri-arrow-right-line"></i></a>
+                </div>
+
+                <div class="card-dark p-8 fade-up delay-100">
+                    <div class="service-icon mb-6"><i class="ri-layout-grid-line"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">Interior Design</h3>
+                    <p class="text-gray-400 mb-4">Transform your interior spaces with professional design that combines aesthetics with functionality.</p>
+                    <ul class="space-y-2 text-gray-400 mb-6">
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Space Planning</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Color Consultation</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Furniture Layout</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Material Selection</li>
+                    </ul>
+                    <a href="consultation.html" class="text-accent hover:text-accent-light">Get Quote <i class="ri-arrow-right-line"></i></a>
+                </div>
+
+                <div class="card-dark p-8 fade-up delay-200">
+                    <div class="service-icon mb-6"><i class="ri-home-4-line"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">Exterior Design</h3>
+                    <p class="text-gray-400 mb-4">Create stunning exterior designs that make a lasting impression and enhance curb appeal.</p>
+                    <ul class="space-y-2 text-gray-400 mb-6">
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Facade Design</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Landscape Design</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Outdoor Spaces</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Lighting Design</li>
+                    </ul>
+                    <a href="consultation.html" class="text-accent hover:text-accent-light">Get Quote <i class="ri-arrow-right-line"></i></a>
+                </div>
+
+                <div class="card-dark p-8 fade-up">
+                    <div class="service-icon mb-6"><i class="ri-drafting-line"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">AutoCAD Drafting</h3>
+                    <p class="text-gray-400 mb-4">Professional 2D and 3D drafting services with precision and attention to detail for construction.</p>
+                    <ul class="space-y-2 text-gray-400 mb-6">
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Floor Plans</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Section Details</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Elevations</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Working Drawings</li>
+                    </ul>
+                    <a href="consultation.html" class="text-accent hover:text-accent-light">Get Quote <i class="ri-arrow-right-line"></i></a>
+                </div>
+
+                <div class="card-dark p-8 fade-up delay-100">
+                    <div class="service-icon mb-6"><i class="ri-box-3d-line"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">3D Visualization</h3>
+                    <p class="text-gray-400 mb-4">Photorealistic 3D renders and visualizations to help you visualize your project before construction.</p>
+                    <ul class="space-y-2 text-gray-400 mb-6">
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Photo-realistic Renders</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Virtual Tours</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Animation</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Panorama Views</li>
+                    </ul>
+                    <a href="consultation.html" class="text-accent hover:text-accent-light">Get Quote <i class="ri-arrow-right-line"></i></a>
+                </div>
+
+                <div class="card-dark p-8 fade-up delay-200">
+                    <div class="service-icon mb-6"><i class="ri-factory-line"></i></div>
+                    <h3 class="text-xl font-semibold mb-3">Factory Design</h3>
+                    <p class="text-gray-400 mb-4">Efficient factory layouts and industrial building designs optimized for productivity and workflow.</p>
+                    <ul class="space-y-2 text-gray-400 mb-6">
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Layout Planning</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Production Flow</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Warehouse Design</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Office Integration</li>
+                    </ul>
+                    <a href="consultation.html" class="text-accent hover:text-accent-light">Get Quote <i class="ri-arrow-right-line"></i></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-secondary">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-12 items-center">
+                <div class="fade-up">
+                    <span class="text-accent text-sm font-semibold uppercase tracking-wider">Why Choose Me</span>
+                    <h2 class="text-4xl font-bold mt-2 mb-6">Professional Approach</h2>
+                    <p class="text-gray-400 mb-6">I combine technical expertise with creative design thinking to deliver exceptional results for every project.</p>
+                    <div class="space-y-4">
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center"><i class="ri-time-line text-accent text-xl"></i></div>
+                            <div>
+                                <h4 class="font-semibold">Fast Delivery</h4>
+                                <p class="text-gray-400 text-sm">Projects completed on time</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center"><i class="ri-quality-good-line text-accent text-xl"></i></div>
+                            <div>
+                                <h4 class="font-semibold">Quality Assurance</h4>
+                                <p class="text-gray-400 text-sm">High standards maintained</p>
+                            </div>
+                        </div>
+                        <div class="flex items-center gap-4">
+                            <div class="w-12 h-12 bg-accent/20 rounded-lg flex items-center justify-center"><i class="ri-customer-service-line text-accent text-xl"></i></div>
+                            <div>
+                                <h4 class="font-semibold">Dedicated Support</h4>
+                                <p class="text-gray-400 text-sm">24/7 communication</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-up delay-100">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="Professional" class="w-full rounded-lg">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-primary">
+        <div class="container mx-auto px-6 text-center">
+            <div class="fade-up">
+                <h2 class="text-4xl font-bold mb-6">Ready to Start Your Project?</h2>
+                <p class="text-gray-400 mb-8 max-w-2xl mx-auto">Contact me today for a free consultation and let's bring your vision to life.</p>
+                <a href="consultation.html" class="btn-gold">Request Consultation</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-primary border-t border-border pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <a href="index.html" class="text-2xl font-bold text-gradient-gold mb-4 block">ZF<span class="text-white">Mathin</span></a>
+                    <p class="text-gray-400 mb-6">Professional Civil Engineer & Architectural Designer.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-card-bg rounded flex items-center justify-center text-white hover:bg-accent hover:text-primary"><i class="ri-facebook-fill"></i></a>
+                        <a href="#" class="w-10 h-10 bg-card-bg rounded flex items-center justify-center text-white hover:bg-accent hover:text-primary"><i class="ri-instagram-line"></i></a>
+                        <a href="#" class="w-10 h-10 bg-card-bg rounded flex items-center justify-center text-white hover:bg-accent hover:text-primary"><i class="ri-linkedin-fill"></i></a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="footer-link hover:text-accent">Home</a></li>
+                        <li><a href="about.html" class="footer-link hover:text-accent">About</a></li>
+                        <li><a href="services.html" class="footer-link hover:text-accent">Services</a></li>
+                        <li><a href="projects.html" class="footer-link hover:text-accent">Projects</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="services.html" class="footer-link hover:text-accent">Architectural Design</a></li>
+                        <li><a href="services.html" class="footer-link hover:text-accent">Interior Design</a></li>
+                        <li><a href="services.html" class="footer-link hover:text-accent">3D Visualization</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Contact</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3"><i class="ri-map-pin-line text-accent"></i><span class="text-gray-400">Rangpur, Bangladesh</span></li>
+                        <li class="flex items-center gap-3"><i class="ri-phone-line text-accent"></i><span class="text-gray-400">+880 123 456 7890</span></li>
+                        <li class="flex items-center gap-3"><i class="ri-mail-line text-accent"></i><span class="text-gray-400">info@zfmathin.com</span></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-border pt-8 text-center">
+                <p class="text-gray-400">&copy; 2024 ZF Mathin. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

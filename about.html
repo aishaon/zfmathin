@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="About ZF Mathin - Professional Civil Engineer & Architectural Designer with expertise in 2D/3D Visualization">
+    <meta name="keywords" content="Civil Engineer, Architecture, Interior Design, 3D Visualization, AutoCAD, About">
+    <title>About | ZF Mathin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Hind+Siliguri:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#0A0A0A',
+                        secondary: '#1A1A1A',
+                        accent: '#D4A853',
+                        'accent-light': '#E8B84A',
+                        'card-bg': '#141414',
+                        border: '#2A2A2A',
+                    },
+                    fontFamily: {
+                        poppins: ['Poppins', 'sans-serif'],
+                        bangla: ['Hind Siliguri', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-primary text-white">
+    <!-- Preloader -->
+    <div class="preloader">
+        <div class="loader-circle"></div>
+    </div>
+
+    <!-- WhatsApp Float -->
+    <a href="https://wa.me/8801234567890" target="_blank" class="whatsapp-float">
+        <i class="ri-whatsapp-line"></i>
+    </a>
+
+    <!-- Header -->
+    <header class="header fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="text-2xl font-bold text-gradient-gold">ZF<span class="text-white">Mathin</span></a>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="index.html" class="nav-link text-white hover:text-accent transition-colors">Home</a>
+                    <a href="about.html" class="nav-link text-white hover:text-accent transition-colors active">About</a>
+                    <a href="services.html" class="nav-link text-white hover:text-accent transition-colors">Services</a>
+                    <a href="projects.html" class="nav-link text-white hover:text-accent transition-colors">Projects</a>
+                    <a href="gallery.html" class="nav-link text-white hover:text-accent transition-colors">Gallery</a>
+                    <a href="blog.html" class="nav-link text-white hover:text-accent transition-colors">Blog</a>
+                    <a href="contact.html" class="nav-link text-white hover:text-accent transition-colors">Contact</a>
+                </nav>
+                <div class="hidden md:block">
+                    <a href="consultation.html" class="btn-gold text-sm">Get Consultation</a>
+                </div>
+                <button class="md:hidden mobile-toggle text-2xl text-white">
+                    <i class="ri-menu-4-line"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Mobile Menu -->
+    <div class="mobile-menu fixed top-0 right-0 w-full max-w-md h-full bg-secondary z-50 md:hidden">
+        <div class="p-6">
+            <button class="mobile-close absolute top-6 right-6 text-2xl text-white">
+                <i class="ri-close-line"></i>
+            </button>
+            <nav class="flex flex-col gap-6 mt-12">
+                <a href="index.html" class="nav-link text-xl text-white hover:text-accent">Home</a>
+                <a href="about.html" class="nav-link text-xl text-white hover:text-accent">About</a>
+                <a href="services.html" class="nav-link text-xl text-white hover:text-accent">Services</a>
+                <a href="projects.html" class="nav-link text-xl text-white hover:text-accent">Projects</a>
+                <a href="gallery.html" class="nav-link text-xl text-white hover:text-accent">Gallery</a>
+                <a href="blog.html" class="nav-link text-xl text-white hover:text-accent">Blog</a>
+                <a href="contact.html" class="nav-link text-xl text-white hover:text-accent">Contact</a>
+                <a href="consultation.html" class="btn-gold text-center mt-4">Get Consultation</a>
+            </nav>
+        </div>
+    </div>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container mx-auto px-6">
+            <div class="fade-up">
+                <span class="text-accent text-sm font-semibold uppercase tracking-wider">About Me</span>
+                <h1 class="text-5xl font-bold mt-2">Professional Profile</h1>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section-padding bg-secondary">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-2 gap-16 items-center">
+                <div class="fade-up">
+                    <div class="relative">
+                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=600&q=80" alt="ZF Mathin" class="w-full rounded-lg">
+                        <div class="absolute -bottom-8 -right-8 bg-accent p-8 rounded-lg shadow-xl">
+                            <div class="text-center">
+                                <span class="text-4xl font-bold text-primary counter" data-target="5">0</span>
+                                <span class="text-primary text-sm font-semibold block">Years Experience</span>
+                            </div>
+                        </div>
+                        <div class="absolute -top-8 -left-8 bg-card-bg border border-border p-6 rounded-lg">
+                            <div class="text-center">
+                                <span class="text-3xl font-bold text-accent counter" data-target="50">0</span>
+                                <span class="text-gray-400 text-sm">Projects Completed</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="fade-up delay-100">
+                    <span class="text-accent text-sm font-semibold uppercase tracking-wider">Biography</span>
+                    <h2 class="text-4xl font-bold mt-2 mb-6">Civil Engineer & Architectural Designer</h2>
+                    <p class="text-gray-400 mb-6 leading-relaxed">
+                        I am a passionate Civil Engineer and Architectural Designer with over 5 years of experience in creating exceptional architectural designs and engineering solutions. My expertise lies in transforming client visions into stunning reality through innovative design approaches and technical precision.
+                    </p>
+                    <p class="text-gray-400 mb-8 leading-relaxed">
+                        Specializing in modern architectural concepts, interior and exterior design, factory planning, and professional 2D/3D drafting, I combine creativity with engineering precision to deliver projects that exceed expectations. My proficiency in industry-standard software including AutoCAD, 3ds Max, and SketchUp enables me to create detailed visualizations that help clients understand their projects before construction begins.
+                    </p>
+                    <div class="flex gap-4">
+                        <a href="contact.html" class="btn-gold">Contact Me</a>
+                        <a href="projects.html" class="btn-outline">View Projects</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education & Experience -->
+    <section class="section-padding bg-primary">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-up">
+                <span class="text-accent text-sm font-semibold uppercase tracking-wider">Background</span>
+                <h2 class="text-4xl font-bold mt-2">Education & Experience</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-12 max-w-5xl mx-auto">
+                <!-- Education -->
+                <div class="fade-up">
+                    <h3 class="text-2xl font-semibold mb-8 flex items-center gap-3">
+                        <i class="ri-graduation-cap-line text-accent"></i> Education
+                    </h3>
+                    <div class="space-y-8">
+                        <div class="timeline-item">
+                            <span class="text-accent text-sm">2019 - 2023</span>
+                            <h4 class="text-lg font-semibold mt-1">Bachelor of Civil Engineering</h4>
+                            <p class="text-gray-400 mt-2">Bangladesh University of Engineering and Technology (BUET)</p>
+                            <p class="text-gray-500 text-sm mt-2">Specialized in Structural Engineering and Architectural Design</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="text-accent text-sm">2017 - 2019</span>
+                            <h4 class="text-lg font-semibold mt-1">Higher Secondary Certificate</h4>
+                            <p class="text-gray-400 mt-2">Rangpur Government College</p>
+                            <p class="text-gray-500 text-sm mt-2">Science Group - GPA: 5.00</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Experience -->
+                <div class="fade-up delay-100">
+                    <h3 class="text-2xl font-semibold mb-8 flex items-center gap-3">
+                        <i class="ri-briefcase-line text-accent"></i> Experience
+                    </h3>
+                    <div class="space-y-8">
+                        <div class="timeline-item">
+                            <span class="text-accent text-sm">2023 - Present</span>
+                            <h4 class="text-lg font-semibold mt-1">Senior Architectural Designer</h4>
+                            <p class="text-gray-400 mt-2">ZF Mathin Studio</p>
+                            <p class="text-gray-500 text-sm mt-2">Leading residential and commercial projects</p>
+                        </div>
+                        <div class="timeline-item">
+                            <span class="text-accent text-sm">2021 - 2023</span>
+                            <h4 class="text-lg font-semibold mt-1">Junior Engineer</h4>
+                            <p class="text-gray-400 mt-2">Elite Architects Ltd.</p>
+                            <p class="text-gray-500 text-sm mt-2">3D visualization and AutoCAD drafting</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Grid -->
+    <section class="section-padding bg-secondary">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-up">
+                <span class="text-accent text-sm font-semibold uppercase tracking-wider">Expertise</span>
+                <h2 class="text-4xl font-bold mt-2">Professional Skills</h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="card-dark p-8 fade-up">
+                    <div class="w-16 h-16 bg-accent/20 rounded-lg flex items-center justify-center mb-6">
+                        <i class="ri-drafting-line text-accent text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Civil Engineering</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Structural Analysis</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Building Design</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Construction Planning</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Site Management</li>
+                    </ul>
+                </div>
+
+                <div class="card-dark p-8 fade-up delay-100">
+                    <div class="w-16 h-16 bg-accent/20 rounded-lg flex items-center justify-center mb-6">
+                        <i class="ri-building-line text-accent text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">Architectural Design</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Concept Development</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Space Planning</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Building Layout</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Elevation Design</li>
+                    </ul>
+                </div>
+
+                <div class="card-dark p-8 fade-up delay-200">
+                    <div class="w-16 h-16 bg-accent/20 rounded-lg flex items-center justify-center mb-6">
+                        <i class="ri-box-3d-line text-accent text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-4">3D Visualization</h3>
+                    <ul class="space-y-2 text-gray-400">
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Photorealistic Renders</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Virtual Tours</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Animation</li>
+                        <li class="flex items-center gap-2"><i class="ri-check-line text-accent"></i> Interior Visualization</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Software Skills -->
+    <section class="section-padding bg-primary">
+        <div class="container mx-auto px-6">
+            <div class="text-center mb-16 fade-up">
+                <span class="text-accent text-sm font-semibold uppercase tracking-wider">Tools</span>
+                <h2 class="text-4xl font-bold mt-2">Software Expertise</h2>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 max-w-5xl mx-auto">
+                <div class="card-dark p-6 flex items-center gap-4 fade-up">
+                    <div class="w-14 h-14 bg-accent/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="ri-drafting-line text-accent text-2xl"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium">AutoCAD 2D/3D</span>
+                            <span class="text-accent">95%</span>
+                        </div>
+                        <div class="h-2 bg-primary rounded-full overflow-hidden">
+                            <div class="skill-bar h-full bg-gradient-to-r from-accent to-accent-light rounded-full" style="--target-width: 95%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-dark p-6 flex items-center gap-4 fade-up delay-100">
+                    <div class="w-14 h-14 bg-accent/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="ri-cube-line text-accent text-2xl"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium">3ds Max</span>
+                            <span class="text-accent">90%</span>
+                        </div>
+                        <div class="h-2 bg-primary rounded-full overflow-hidden">
+                            <div class="skill-bar h-full bg-gradient-to-r from-accent to-accent-light rounded-full" style="--target-width: 90%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-dark p-6 flex items-center gap-4 fade-up delay-200">
+                    <div class="w-14 h-14 bg-accent/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="ri-landscape-line text-accent text-2xl"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium">SketchUp</span>
+                            <span class="text-accent">92%</span>
+                        </div>
+                        <div class="h-2 bg-primary rounded-full overflow-hidden">
+                            <div class="skill-bar h-full bg-gradient-to-r from-accent to-accent-light rounded-full" style="--target-width: 92%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-dark p-6 flex items-center gap-4 fade-up">
+                    <div class="w-14 h-14 bg-accent/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="ri-layout-grid-line text-accent text-2xl"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium">V-Ray</span>
+                            <span class="text-accent">88%</span>
+                        </div>
+                        <div class="h-2 bg-primary rounded-full overflow-hidden">
+                            <div class="skill-bar h-full bg-gradient-to-r from-accent to-accent-light rounded-full" style="--target-width: 88%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-dark p-6 flex items-center gap-4 fade-up delay-100">
+                    <div class="w-14 h-14 bg-accent/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="ri-image-line text-accent text-2xl"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium">Adobe Photoshop</span>
+                            <span class="text-accent">85%</span>
+                        </div>
+                        <div class="h-2 bg-primary rounded-full overflow-hidden">
+                            <div class="skill-bar h-full bg-gradient-to-r from-accent to-accent-light rounded-full" style="--target-width: 85%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card-dark p-6 flex items-center gap-4 fade-up delay-200">
+                    <div class="w-14 h-14 bg-accent/20 rounded-lg flex items-center justify-center flex-shrink-0">
+                        <i class="ri-movie-line text-accent text-2xl"></i>
+                    </div>
+                    <div class="flex-1">
+                        <div class="flex justify-between mb-2">
+                            <span class="font-medium">Lumion</span>
+                            <span class="text-accent">82%</span>
+                        </div>
+                        <div class="h-2 bg-primary rounded-full overflow-hidden">
+                            <div class="skill-bar h-full bg-gradient-to-r from-accent to-accent-light rounded-full" style="--target-width: 82%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Design Philosophy -->
+    <section class="section-padding bg-secondary">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto text-center fade-up">
+                <span class="text-accent text-sm font-semibold uppercase tracking-wider">Philosophy</span>
+                <h2 class="text-4xl font-bold mt-2 mb-8">Design Philosophy</h2>
+                <p class="text-xl text-gray-300 leading-relaxed mb-8">
+                    "Architecture is not just about creating buildings; it's about crafting experiences. I believe in the power of thoughtful design to transform spaces and improve lives. Every project is an opportunity to create something meaningful, functional, and beautiful."
+                </p>
+                <div class="grid md:grid-cols-3 gap-8 mt-12">
+                    <div>
+                        <div class="text-4xl font-bold text-accent mb-2">50+</div>
+                        <div class="text-gray-400">Projects Completed</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold text-accent mb-2">30+</div>
+                        <div class="text-gray-400">Happy Clients</div>
+                    </div>
+                    <div>
+                        <div class="text-4xl font-bold text-accent mb-2">5+</div>
+                        <div class="text-gray-400">Years Experience</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="section-padding bg-primary">
+        <div class="container mx-auto px-6 text-center">
+            <div class="fade-up">
+                <h2 class="text-4xl font-bold mb-6">Let's Work Together</h2>
+                <p class="text-gray-400 mb-8 max-w-2xl mx-auto">Have a project in mind? Let's discuss how we can bring your vision to life.</p>
+                <div class="flex justify-center gap-4">
+                    <a href="contact.html" class="btn-gold">Get In Touch</a>
+                    <a href="consultation.html" class="btn-outline">Request Consultation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-primary border-t border-border pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <a href="index.html" class="text-2xl font-bold text-gradient-gold mb-4 block">ZF<span class="text-white">Mathin</span></a>
+                    <p class="text-gray-400 mb-6">Professional Civil Engineer & Architectural Designer.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-card-bg rounded flex items-center justify-center text-white hover:bg-accent hover:text-primary transition-colors">
+                            <i class="ri-facebook-fill"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-card-bg rounded flex items-center justify-center text-white hover:bg-accent hover:text-primary transition-colors">
+                            <i class="ri-instagram-line"></i>
+                        </a>
+                        <a href="#" class="w-10 h-10 bg-card-bg rounded flex items-center justify-center text-white hover:bg-accent hover:text-primary transition-colors">
+                            <i class="ri-linkedin-fill"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Quick Links</h4>
+                    <ul class="space-y-3">
+                        <li><a href="index.html" class="footer-link hover:text-accent">Home</a></li>
+                        <li><a href="about.html" class="footer-link hover:text-accent">About</a></li>
+                        <li><a href="services.html" class="footer-link hover:text-accent">Services</a></li>
+                        <li><a href="projects.html" class="footer-link hover:text-accent">Projects</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Services</h4>
+                    <ul class="space-y-3">
+                        <li><a href="services.html" class="footer-link hover:text-accent">Architectural Design</a></li>
+                        <li><a href="services.html" class="footer-link hover:text-accent">Interior Design</a></li>
+                        <li><a href="services.html" class="footer-link hover:text-accent">3D Visualization</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-lg font-semibold mb-6">Contact</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-center gap-3">
+                            <i class="ri-map-pin-line text-accent"></i>
+                            <span class="text-gray-400">Rangpur, Bangladesh</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="ri-phone-line text-accent"></i>
+                            <span class="text-gray-400">+880 123 456 7890</span>
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <i class="ri-mail-line text-accent"></i>
+                            <span class="text-gray-400">info@zfmathin.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-border pt-8 text-center">
+                <p class="text-gray-400">&copy; 2024 ZF Mathin. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

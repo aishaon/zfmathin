@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Consultation - ZF Mathin - Request a project consultation">
+    <title>Consultation | ZF Mathin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#0A0A0A', secondary: '#1A1A1A', accent: '#D4A853', 'accent-light': '#E8B84A', 'card-bg': '#141414', border: '#2A2A2A' },
+                    fontFamily: { poppins: ['Poppins', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-primary text-white">
+    <div class="preloader"><div class="loader-circle"></div></div>
+    <a href="https://wa.me/8801234567890" target="_blank" class="whatsapp-float"><i class="ri-whatsapp-line"></i></a>
+
+    <header class="header fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="text-2xl font-bold text-gradient-gold">ZF<span class="text-white">Mathin</span></a>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="index.html" class="nav-link text-white hover:text-accent">Home</a>
+                    <a href="about.html" class="nav-link text-white hover:text-accent">About</a>
+                    <a href="services.html" class="nav-link text-white hover:text-accent">Services</a>
+                    <a href="projects.html" class="nav-link text-white hover:text-accent">Projects</a>
+                    <a href="gallery.html" class="nav-link text-white hover:text-accent">Gallery</a>
+                    <a href="blog.html" class="nav-link text-white hover:text-accent">Blog</a>
+                    <a href="contact.html" class="nav-link text-white hover:text-accent">Contact</a>
+                </nav>
+                <div class="hidden md:block"><a href="consultation.html" class="btn-gold text-sm">Get Consultation</a></div>
+                <button class="md:hidden mobile-toggle text-2xl text-white"><i class="ri-menu-4-line"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu fixed top-0 right-0 w-full max-w-md h-full bg-secondary z-50 md:hidden">
+        <div class="p-6">
+            <button class="mobile-close absolute top-6 right-6 text-2xl text-white"><i class="ri-close-line"></i></button>
+            <nav class="flex flex-col gap-6 mt-12">
+                <a href="index.html" class="nav-link text-xl text-white">Home</a>
+                <a href="about.html" class="nav-link text-xl text-white">About</a>
+                <a href="services.html" class="nav-link text-xl text-white">Services</a>
+                <a href="projects.html" class="nav-link text-xl text-white">Projects</a>
+                <a href="gallery.html" class="nav-link text-xl text-white">Gallery</a>
+                <a href="blog.html" class="nav-link text-xl text-white">Blog</a>
+                <a href="contact.html" class="nav-link text-xl text-white">Contact</a>
+                <a href="consultation.html" class="btn-gold text-center mt-4">Get Consultation</a>
+            </nav>
+        </div>
+    </div>
+
+    <section class="page-header">
+        <div class="container mx-auto px-6">
+            <div class="fade-up">
+                <span class="text-accent text-sm font-semibold uppercase tracking-wider">Consultation</span>
+                <h1 class="text-5xl font-bold mt-2">Request Consultation</h1>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-primary">
+        <div class="container mx-auto px-6">
+            <div class="max-w-4xl mx-auto">
+                <div class="text-center mb-12 fade-up">
+                    <span class="text-accent text-sm font-semibold uppercase tracking-wider">Start Your Project</span>
+                    <h2 class="text-4xl font-bold mt-2">Tell Us About Your Project</h2>
+                    <p class="text-gray-400 mt-4">Fill out the form below and we'll get back to you within 24 hours.</p>
+                </div>
+
+                <form class="space-y-8 fade-up">
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm mb-2 text-gray-400">Full Name *</label>
+                            <input type="text" class="form-input" placeholder="Your Full Name" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm mb-2 text-gray-400">Phone Number *</label>
+                            <input type="tel" class="form-input" placeholder="+880 123 456 789" required>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm mb-2 text-gray-400">Email Address *</label>
+                            <input type="email" class="form-input" placeholder="your@email.com" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm mb-2 text-gray-400">Preferred Contact Time</label>
+                            <select class="form-input">
+                                <option>Morning (9AM - 12PM)</option>
+                                <option>Afternoon (12PM - 5PM)</option>
+                                <option>Evening (5PM - 8PM)</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div class="grid md:grid-cols-3 gap-6">
+                        <div>
+                            <label class="block text-sm mb-2 text-gray-400">Plot Size *</label>
+                            <input type="text" class="form-input" placeholder="e.g., 10 katha" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm mb-2 text-gray-400">Building Type *</label>
+                            <select class="form-input" required>
+                                <option value="">Select Type</option>
+                                <option>Residential</option>
+                                <option>Commercial</option>
+                                <option>Industrial</option>
+                                <option>Mixed Use</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm mb-2 text-gray-400">Number of Floors *</label>
+                            <select class="form-input" required>
+                                <option value="">Select Floors</option>
+                                <option>1 Floor</option>
+                                <option>2 Floors</option>
+                                <option>3 Floors</option>
+                                <option>4 Floors</option>
+                                <option>5+ Floors</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm mb-2 text-gray-400">Estimated Budget (BDT)</label>
+                        <select class="form-input">
+                            <option>Under 10 Lakh</option>
+                            <option>10 - 20 Lakh</option>
+                            <option>20 - 50 Lakh</option>
+                            <option>50 Lakh - 1 Crore</option>
+                            <option>1 Crore+</option>
+                            <option>Not Sure</option>
+                        </select>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm mb-2 text-gray-400">Project Type *</label>
+                        <div class="grid md:grid-cols-3 gap-4">
+                            <label class="card-dark p-4 cursor-pointer text-center">
+                                <input type="radio" name="project_type" value="new" class="hidden" checked>
+                                <i class="ri-building-line text-3xl text-accent mb-2"></i>
+                                <span class="block">New Construction</span>
+                            </label>
+                            <label class="card-dark p-4 cursor-pointer text-center">
+                                <input type="radio" name="project_type" value="renovation" class="hidden">
+                                <i class="ri-paint-brush-line text-3xl text-accent mb-2"></i>
+                                <span class="block">Renovation</span>
+                            </label>
+                            <label class="card-dark p-4 cursor-pointer text-center">
+                                <input type="radio" name="project_type" value="design" class="hidden">
+                                <i class="ri-drafting-line text-3xl text-accent mb-2"></i>
+                                <span class="block">Design Only</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm mb-2 text-gray-400">Services Required</label>
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <label class="flex items-center gap-3 p-4 bg-card-bg rounded-lg cursor-pointer">
+                                <input type="checkbox" class="w-5 h-5 accent-accent">
+                                <span>Architectural Design</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-4 bg-card-bg rounded-lg cursor-pointer">
+                                <input type="checkbox" class="w-5 h-5 accent-accent">
+                                <span>Interior Design</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-4 bg-card-bg rounded-lg cursor-pointer">
+                                <input type="checkbox" class="w-5 h-5 accent-accent">
+                                <span>3D Visualization</span>
+                            </label>
+                            <label class="flex items-center gap-3 p-4 bg-card-bg rounded-lg cursor-pointer">
+                                <input type="checkbox" class="w-5 h-5 accent-accent">
+                                <span>AutoCAD Drafting</span>
+                            </label>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm mb-2 text-gray-400">Project Details *</label>
+                        <textarea class="form-input" rows="6" placeholder="Tell us about your project requirements, ideas, and any specific preferences..." required></textarea>
+                    </div>
+
+                    <div>
+                        <label class="block text-sm mb-2 text-gray-400">How did you hear about us?</label>
+                        <select class="form-input">
+                            <option>Social Media</option>
+                            <option>Google Search</option>
+                            <option>Friend/Referral</option>
+                            <option>Previous Client</option>
+                            <option>Other</option>
+                        </select>
+                    </div>
+
+                    <div class="text-center">
+                        <button type="submit" class="btn-gold text-lg px-12">Submit Request</button>
+                        <p class="text-gray-400 text-sm mt-4">We'll contact you within 24 hours to discuss your project.</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-secondary">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-3 gap-8 text-center">
+                <div class="fade-up">
+                    <div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="ri-chat-3-line text-accent text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Quick Response</h3>
+                    <p class="text-gray-400">Get within 24 hours</p>
+                </div>
+                <div class="fade-up delay-100">
+                    <div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="ri-discuss-line text-accent text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Free Consultation</h3>
+                    <p class="text-gray-400">No obligation discussion</p>
+                </div>
+                <div class="fade-up delay-200">
+                    <div class="w-16 h-16 bg-accent/20 rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="ri-team-line text-accent text-3xl"></i>
+                    </div>
+                    <h3 class="text-xl font-semibold mb-2">Expert Team</h3>
+                    <p class="text-gray-400">Professional guidance</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-primary border-t border-border pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <a href="index.html" class="text-2xl font-bold text-gradient-gold mb-4 block">ZF<span class="text-white">Mathin</span></a>
+                    <p class="text-gray-400 mb-6">Professional Civil Engineer & Architectural Designer.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-card-bg rounded flex items-center justify-center text-white hover:bg-accent hover:text-primary"><i class="ri-facebook-fill"></i></a>
+                        <a href="#" class="w-10 h-10 bg-card-bg rounded flex items-center justify-center text-white hover:bg-accent hover:text-primary"><i class="ri-instagram-line"></i></a>
+                        <a href="#" class="w-10 h-10 bg-card-bg rounded flex items-center justify-center text-white hover:bg-accent hover:text-primary"><i class="ri-linkedin-fill"></i></a>
+                    </div>
+                </div>
+                <div><h4 class="text-lg font-semibold mb-6">Quick Links</h4><ul class="space-y-3"><li><a href="index.html" class="footer-link hover:text-accent">Home</a></li><li><a href="about.html" class="footer-link hover:text-accent">About</a></li><li><a href="services.html" class="footer-link hover:text-accent">Services</a></li><li><a href="projects.html" class="footer-link hover:text-accent">Projects</a></li></ul></div>
+                <div><h4 class="text-lg font-semibold mb-6">Services</h4><ul class="space-y-3"><li><a href="services.html" class="footer-link hover:text-accent">Architectural Design</a></li><li><a href="services.html" class="footer-link hover:text-accent">Interior Design</a></li><li><a href="services.html" class="footer-link hover:text-accent">3D Visualization</a></li></ul></div>
+                <div><h4 class="text-lg font-semibold mb-6">Contact</h4><ul class="space-y-3"><li class="flex items-center gap-3"><i class="ri-map-pin-line text-accent"></i><span class="text-gray-400">Rangpur, Bangladesh</span></li><li class="flex items-center gap-3"><i class="ri-phone-line text-accent"></i><span class="text-gray-400">+880 123 456 7890</span></li><li class="flex items-center gap-3"><i class="ri-mail-line text-accent"></i><span class="text-gray-400">info@zfmathin.com</span></li></ul></div>
+            </div>
+            <div class="border-t border-border pt-8 text-center"><p class="text-gray-400">&copy; 2024 ZF Mathin. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

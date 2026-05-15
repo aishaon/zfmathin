@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio - ZF Mathin Projects including Residential, Commercial, Factory, Interior, Exterior designs">
+    <meta name="keywords" content="Portfolio, Projects, Architecture, Interior Design, Factory Design">
+    <title>Projects | ZF Mathin</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@3.5.0/fonts/remixicon.css" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: { primary: '#0A0A0A', secondary: '#1A1A1A', accent: '#D4A853', 'accent-light': '#E8B84A', 'card-bg': '#141414', border: '#2A2A2A' },
+                    fontFamily: { poppins: ['Poppins', 'sans-serif'] }
+                }
+            }
+        }
+    </script>
+</head>
+<body class="font-poppins bg-primary text-white">
+    <div class="preloader"><div class="loader-circle"></div></div>
+    <a href="https://wa.me/8801234567890" target="_blank" class="whatsapp-float"><i class="ri-whatsapp-line"></i></a>
+
+    <header class="header fixed top-0 left-0 right-0 z-50 transition-all duration-300 glass">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex items-center justify-between">
+                <a href="index.html" class="text-2xl font-bold text-gradient-gold">ZF<span class="text-white">Mathin</span></a>
+                <nav class="hidden md:flex items-center gap-8">
+                    <a href="index.html" class="nav-link text-white hover:text-accent">Home</a>
+                    <a href="about.html" class="nav-link text-white hover:text-accent">About</a>
+                    <a href="services.html" class="nav-link text-white hover:text-accent">Services</a>
+                    <a href="projects.html" class="nav-link text-white hover:text-accent active">Projects</a>
+                    <a href="gallery.html" class="nav-link text-white hover:text-accent">Gallery</a>
+                    <a href="blog.html" class="nav-link text-white hover:text-accent">Blog</a>
+                    <a href="contact.html" class="nav-link text-white hover:text-accent">Contact</a>
+                </nav>
+                <div class="hidden md:block"><a href="consultation.html" class="btn-gold text-sm">Get Consultation</a></div>
+                <button class="md:hidden mobile-toggle text-2xl text-white"><i class="ri-menu-4-line"></i></button>
+            </div>
+        </div>
+    </header>
+
+    <div class="mobile-menu fixed top-0 right-0 w-full max-w-md h-full bg-secondary z-50 md:hidden">
+        <div class="p-6">
+            <button class="mobile-close absolute top-6 right-6 text-2xl text-white"><i class="ri-close-line"></i></button>
+            <nav class="flex flex-col gap-6 mt-12">
+                <a href="index.html" class="nav-link text-xl text-white">Home</a>
+                <a href="about.html" class="nav-link text-xl text-white">About</a>
+                <a href="services.html" class="nav-link text-xl text-white">Services</a>
+                <a href="projects.html" class="nav-link text-xl text-white">Projects</a>
+                <a href="gallery.html" class="nav-link text-xl text-white">Gallery</a>
+                <a href="blog.html" class="nav-link text-xl text-white">Blog</a>
+                <a href="contact.html" class="nav-link text-xl text-white">Contact</a>
+                <a href="consultation.html" class="btn-gold text-center mt-4">Get Consultation</a>
+            </nav>
+        </div>
+    </div>
+
+    <section class="page-header">
+        <div class="container mx-auto px-6">
+            <div class="fade-up">
+                <span class="text-accent text-sm font-semibold uppercase tracking-wider">Portfolio</span>
+                <h1 class="text-5xl font-bold mt-2">My Projects</h1>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-primary">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-wrap justify-center gap-4 mb-12 fade-up">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="residential">Residential</button>
+                <button class="filter-btn" data-filter="commercial">Commercial</button>
+                <button class="filter-btn" data-filter="factory">Factory</button>
+                <button class="filter-btn" data-filter="interior">Interior</button>
+                <button class="filter-btn" data-filter="exterior">Exterior</button>
+                <button class="filter-btn" data-filter="3d">3D Visualization</button>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="project-item relative rounded-lg overflow-hidden fade-up" data-category="residential">
+                    <img src="https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=600&q=80" alt="Modern Villa" class="w-full h-80 object-cover">
+                    <div class="project-overlay">
+                        <span class="inline-block px-3 py-1 bg-accent text-primary text-xs rounded-full mb-2 w-fit">Residential</span>
+                        <h3 class="text-xl font-semibold project-title">Modern Villa Design</h3>
+                        <p class="text-gray-400 text-sm mt-2">Contemporary residential villa with modern architectural elements</p>
+                        <div class="mt-4 flex gap-2">
+                            <span class="text-xs text-gray-500">AutoCAD</span>
+                            <span class="text-xs text-gray-500">3ds Max</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item relative rounded-lg overflow-hidden fade-up delay-100" data-category="commercial">
+                    <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=600&q=80" alt="Office Building" class="w-full h-80 object-cover">
+                    <div class="project-overlay">
+                        <span class="inline-block px-3 py-1 bg-accent text-primary text-xs rounded-full mb-2 w-fit">Commercial</span>
+                        <h3 class="text-xl font-semibold project-title">Corporate Office Tower</h3>
+                        <p class="text-gray-400 text-sm mt-2">Modern commercial office building with glass facade</p>
+                        <div class="mt-4 flex gap-2">
+                            <span class="text-xs text-gray-500">SketchUp</span>
+                            <span class="text-xs text-gray-500">V-Ray</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item relative rounded-lg overflow-hidden fade-up delay-200" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=600&q=80" alt="Interior" class="w-full h-80 object-cover">
+                    <div class="project-overlay">
+                        <span class="inline-block px-3 py-1 bg-accent text-primary text-xs rounded-full mb-2 w-fit">Interior</span>
+                        <h3 class="text-xl font-semibold project-title">Luxury Interior</h3>
+                        <p class="text-gray-400 text-sm mt-2">Elegant interior design for premium residence</p>
+                        <div class="mt-4 flex gap-2">
+                            <span class="text-xs text-gray-500">3ds Max</span>
+                            <span class="text-xs text-gray-500">Photoshop</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item relative rounded-lg overflow-hidden fade-up" data-category="factory">
+                    <img src="https://images.unsplash.com/photo-1565008447742-97f6f38c982c?w=600&q=80" alt="Factory" class="w-full h-80 object-cover">
+                    <div class="project-overlay">
+                        <span class="inline-block px-3 py-1 bg-accent text-primary text-xs rounded-full mb-2 w-fit">Factory</span>
+                        <h3 class="text-xl font-semibold project-title">Industrial Factory</h3>
+                        <p class="text-gray-400 text-sm mt-2">Modern factory layout with efficient space planning</p>
+                        <div class="mt-4 flex gap-2">
+                            <span class="text-xs text-gray-500">AutoCAD</span>
+                            <span class="text-xs text-gray-500">SketchUp</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item relative rounded-lg overflow-hidden fade-up delay-100" data-category="exterior">
+                    <img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?w=600&q=80" alt="Exterior" class="w-full h-80 object-cover">
+                    <div class="project-overlay">
+                        <span class="inline-block px-3 py-1 bg-accent text-primary text-xs rounded-full mb-2 w-fit">Exterior</span>
+                        <h3 class="text-xl font-semibold project-title">Modern Exterior</h3>
+                        <p class="text-gray-400 text-sm mt-2">Contemporary exterior design with landscape</p>
+                        <div class="mt-4 flex gap-2">
+                            <span class="text-xs text-gray-500">3ds Max</span>
+                            <span class="text-xs text-gray-500">Lumion</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item relative rounded-lg overflow-hidden fade-up delay-200" data-category="3d">
+                    <img src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=600&q=80" alt="3D Render" class="w-full h-80 object-cover">
+                    <div class="project-overlay">
+                        <span class="inline-block px-3 py-1 bg-accent text-primary text-xs rounded-full mb-2 w-fit">3D Visualization</span>
+                        <h3 class="text-xl font-semibold project-title">3D Architectural Render</h3>
+                        <p class="text-gray-400 text-sm mt-2">Realistic 3D visualization for client presentation</p>
+                        <div class="mt-4 flex gap-2">
+                            <span class="text-xs text-gray-500">3ds Max</span>
+                            <span class="text-xs text-gray-500">V-Ray</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item relative rounded-lg overflow-hidden fade-up" data-category="residential">
+                    <img src="https://images.unsplash.com/photo-1600585154526-990dced4db0d?w=600&q=80" alt="Residential" class="w-full h-80 object-cover">
+                    <div class="project-overlay">
+                        <span class="inline-block px-3 py-1 bg-accent text-primary text-xs rounded-full mb-2 w-fit">Residential</span>
+                        <h3 class="text-xl font-semibold project-title">Luxury Bungalow</h3>
+                        <p class="text-gray-400 text-sm mt-2">Spacious bungalow with modern amenities</p>
+                        <div class="mt-4 flex gap-2">
+                            <span class="text-xs text-gray-500">AutoCAD</span>
+                            <span class="text-xs text-gray-500">3ds Max</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item relative rounded-lg overflow-hidden fade-up delay-100" data-category="commercial">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?w=600&q=80" alt="Commercial" class="w-full h-80 object-cover">
+                    <div class="project-overlay">
+                        <span class="inline-block px-3 py-1 bg-accent text-primary text-xs rounded-full mb-2 w-fit">Commercial</span>
+                        <h3 class="text-xl font-semibold project-title">Business Center</h3>
+                        <p class="text-gray-400 text-sm mt-2">Modern commercial complex design</p>
+                        <div class="mt-4 flex gap-2">
+                            <span class="text-xs text-gray-500">SketchUp</span>
+                            <span class="text-xs text-gray-500">V-Ray</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="project-item relative rounded-lg overflow-hidden fade-up delay-200" data-category="interior">
+                    <img src="https://images.unsplash.com/photo-1616486338812-3dadae4b4ace?w=600&q=80" alt="Interior" class="w-full h-80 object-cover">
+                    <div class="project-overlay">
+                        <span class="inline-block px-3 py-1 bg-accent text-primary text-xs rounded-full mb-2 w-fit">Interior</span>
+                        <h3 class="text-xl font-semibold project-title">Modern Kitchen</h3>
+                        <p class="text-gray-400 text-sm mt-2">Contemporary kitchen design with premium finishes</p>
+                        <div class="mt-4 flex gap-2">
+                            <span class="text-xs text-gray-500">3ds Max</span>
+                            <span class="text-xs text-gray-500">Photoshop</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section-padding bg-secondary">
+        <div class="container mx-auto px-6 text-center">
+            <div class="fade-up">
+                <h2 class="text-4xl font-bold mb-6">Have a Project in Mind?</h2>
+                <p class="text-gray-400 mb-8 max-w-2xl mx-auto">Let's discuss your project and create something amazing together.</p>
+                <a href="consultation.html" class="btn-gold">Start Your Project</a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-primary border-t border-border pt-16 pb-8">
+        <div class="container mx-auto px-6">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <a href="index.html" class="text-2xl font-bold text-gradient-gold mb-4 block">ZF<span class="text-white">Mathin</span></a>
+                    <p class="text-gray-400 mb-6">Professional Civil Engineer & Architectural Designer.</p>
+                    <div class="flex gap-4">
+                        <a href="#" class="w-10 h-10 bg-card-bg rounded flex items-center justify-center text-white hover:bg-accent hover:text-primary"><i class="ri-facebook-fill"></i></a>
+                        <a href="#" class="w-10 h-10 bg-card-bg rounded flex items-center justify-center text-white hover:bg-accent hover:text-primary"><i class="ri-instagram-line"></i></a>
+                        <a href="#" class="w-10 h-10 bg-card-bg rounded flex items-center justify-center text-white hover:bg-accent hover:text-primary"><i class="ri-linkedin-fill"></i></a>
+                    </div>
+                </div>
+                <div><h4 class="text-lg font-semibold mb-6">Quick Links</h4><ul class="space-y-3"><li><a href="index.html" class="footer-link hover:text-accent">Home</a></li><li><a href="about.html" class="footer-link hover:text-accent">About</a></li><li><a href="services.html" class="footer-link hover:text-accent">Services</a></li><li><a href="projects.html" class="footer-link hover:text-accent">Projects</a></li></ul></div>
+                <div><h4 class="text-lg font-semibold mb-6">Services</h4><ul class="space-y-3"><li><a href="services.html" class="footer-link hover:text-accent">Architectural Design</a></li><li><a href="services.html" class="footer-link hover:text-accent">Interior Design</a></li><li><a href="services.html" class="footer-link hover:text-accent">3D Visualization</a></li></ul></div>
+                <div><h4 class="text-lg font-semibold mb-6">Contact</h4><ul class="space-y-3"><li class="flex items-center gap-3"><i class="ri-map-pin-line text-accent"></i><span class="text-gray-400">Rangpur, Bangladesh</span></li><li class="flex items-center gap-3"><i class="ri-phone-line text-accent"></i><span class="text-gray-400">+880 123 456 7890</span></li><li class="flex items-center gap-3"><i class="ri-mail-line text-accent"></i><span class="text-gray-400">info@zfmathin.com</span></li></ul></div>
+            </div>
+            <div class="border-t border-border pt-8 text-center"><p class="text-gray-400">&copy; 2024 ZF Mathin. All rights reserved.</p></div>
+        </div>
+    </footer>
+
+    <script src="js/main.js"></script>
+</body>
+</html>
